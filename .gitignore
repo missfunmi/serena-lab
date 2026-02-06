@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# ChromaDB persistent storage (regenerate with: uv run python -c "from ingestion import ingest_chunks; ingest_chunks()")
+knowledge_base/
+
+# Generated evaluation reports (keep .gitkeep to preserve directory structure)
+reports/*.md
